@@ -1,0 +1,218 @@
+main{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 80px, 40px;
+    background-color: lightskyblue;
+    position: sticky;
+     padding: 20px 10px;
+    
+    
+
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+body{
+    margin: 0px;
+    background-color: antiquewhite;
+}
+
+
+
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    color: darkblue;
+    
+}
+
+ nav a{
+    
+    text-decoration: none;
+    color: black;
+    font-weight: 500px;
+    
+    
+       }
+
+
+       .herosection{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+         background-image: url(a\ lady\ cleaning.jpg);
+        background-position: center;
+        background-size: cover;
+        padding: 120px 40px;
+        
+       }
+
+    
+       
+
+
+
+
+
+       .herosection h1{
+        font-size: 40px;
+        margin-bottom: 15px;
+        color: darkblue;
+        font-weight: bold;
+
+       }
+
+       .herosection p{
+        margin-bottom: 20px;
+        font-size: 18px;
+        font-weight: bold;
+        color: white;
+
+       }
+
+       
+  
+
+    .allservicescontainer{
+        display: flex;
+        justify-content: space-between;
+       padding: 60px 40px;
+        
+    }
+
+
+    .services h2{
+       font-size: 50px;
+      text-align: center;
+
+
+    }
+
+    .service-block{
+        background-color: #f4f9ff;
+        padding: 25px;
+        border-radius: 10px;
+        width: 300px;
+        
+        
+    }
+
+    .service-block h4{
+        margin-bottom: 15px;
+        color: #007bff;
+        font-size: 25px;
+    }
+
+    
+
+    .Availability{
+        display: flex;
+        justify-content: center;
+        padding: 60px 40px;
+        background-color: antiquewhite;
+
+
+    }
+
+    table{
+        width: 100%;
+        background-color: #f4f9ff;
+        border-collapse: collapse;
+
+    }
+
+    table, th, td {
+        border: 10px solid #ddd;
+        border-color:solid #ddd;
+        
+
+    }
+
+    th, td {
+        padding: 12px;
+        text-align: center;
+    }
+    th{
+        
+        color: #007bff;
+    }
+
+    .Availability h3{
+         font-size: 50px;
+      text-align: center;
+    }
+
+    .book{
+        display: flex;
+        justify-content: center;
+        padding: 25px;
+        background-color: #f4f9ff;
+        border-radius: 30px;
+        width: 500px;
+        margin-left: 355px;
+        
+        
+
+    }
+
+    h3{
+        display: flex;
+        justify-content: center;
+        font-size: 50px;
+        text-align: center;
+    }
+
+    #fname{
+        width: 100%;
+    }
+    #email{
+      width: 100%;
+    }
+    
+#contact{
+    width: 100%;
+}
+#date{
+    width: 100%;
+}
+
+button{
+    background-color: #007bff;
+    color: #f4f9ff;
+    border-radius: 10px;
+    border-color: #007bff;
+}
+
+
+footer{
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    padding: 20px 40px;
+
+}
+    
+
+
+
+
+    
